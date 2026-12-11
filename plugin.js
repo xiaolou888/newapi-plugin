@@ -4,7 +4,7 @@ export const meta = {
   "name": "22222",
   "icon": "text",
   "description": "22222",
-  "version": "1.1.261210",
+  "version": "1.1.261212",
   "author": {
     "name": "ZZH"
   },
@@ -12,21 +12,11 @@ export const meta = {
     "gpt-image-2",
     "gpt-image-2-2K",
     "gpt-image-2-4K",
-    "gpt-image-2-medium",
-    "gpt-image-2-vip",
     "gpt-image-2.5",
     "gpt-image-2.6",
     "gpt-image-2.6-2K",
     "gpt-image-2.6-4K",
     "gpt-image-2.6-gif",
-    "gpt-image-2.5-flare",
-    "gpt-image-2.6-flare",
-    "gpt-image-2.5-flare-vip",
-    "gpt-image-2.6-flare-vip",
-    "gpt-image-2.5-sunburst",
-    "gpt-image-2.6-sunburst",
-    "gpt-image-2.5-sunburst-vip",
-    "gpt-image-2.6-sunburst-vip",
     "nano_banana_2",
     "nano-banana-2.1",
     "nano-banana-2.1-2K",
@@ -80,21 +70,11 @@ export const meta = {
         "gpt-image-2",
         "gpt-image-2-2K",
         "gpt-image-2-4K",
-        "gpt-image-2-medium",
-        "gpt-image-2-vip",
         "gpt-image-2.5",
         "gpt-image-2.6",
         "gpt-image-2.6-2K",
         "gpt-image-2.6-4K",
         "gpt-image-2.6-gif",
-        "gpt-image-2.5-flare",
-        "gpt-image-2.6-flare",
-        "gpt-image-2.5-flare-vip",
-        "gpt-image-2.6-flare-vip",
-        "gpt-image-2.5-sunburst",
-        "gpt-image-2.6-sunburst",
-        "gpt-image-2.5-sunburst-vip",
-        "gpt-image-2.6-sunburst-vip",
         "nano_banana_2",
         "nano-banana-2.1",
         "nano-banana-2.1-2K",
@@ -116,21 +96,11 @@ export const meta = {
         "gpt-image-2",
         "gpt-image-2-2K",
         "gpt-image-2-4K",
-        "gpt-image-2-medium",
-        "gpt-image-2-vip",
         "gpt-image-2.5",
         "gpt-image-2.6",
         "gpt-image-2.6-2K",
         "gpt-image-2.6-4K",
         "gpt-image-2.6-gif",
-        "gpt-image-2.5-flare",
-        "gpt-image-2.6-flare",
-        "gpt-image-2.5-flare-vip",
-        "gpt-image-2.6-flare-vip",
-        "gpt-image-2.5-sunburst",
-        "gpt-image-2.6-sunburst",
-        "gpt-image-2.5-sunburst-vip",
-        "gpt-image-2.6-sunburst-vip",
         "nano_banana_2",
         "nano-banana-2.1",
         "nano-banana-2.1-2K",
@@ -151,7 +121,7 @@ export const meta = {
     }
   ],
   "allowedHosts": [
-    "zexapi.com"
+    "zygapi.com"
   ],
   "auth": "api_key",
   "usageProfiles": [
@@ -381,18 +351,8 @@ export const meta = {
     },
     {
       "models": [
-        "gpt-image-2-medium",
-        "gpt-image-2-vip",
         "gpt-image-2.6",
         "gpt-image-2.6-gif",
-        "gpt-image-2.5-flare",
-        "gpt-image-2.6-flare",
-        "gpt-image-2.5-flare-vip",
-        "gpt-image-2.6-flare-vip",
-        "gpt-image-2.5-sunburst",
-        "gpt-image-2.6-sunburst",
-        "gpt-image-2.5-sunburst-vip",
-        "gpt-image-2.6-sunburst-vip",
         "nano_banana_2",
         "gemini-3.1-flash-image",
         "gemini-3-pro-image",
@@ -448,9 +408,9 @@ const RATIO_MAP = {
     "2K": "2048x2048",
     "4K": "2880x2880",
     "8K": "8192x8192",
-    "suffixAxis": "1x1",
-    "suffixSlash": "1/1",
-    "suffixColon": "1:1",
+    "suffixAxis": "1x1",  // 拼成 xxx-1x1
+    "suffixSlash": "1/1",  // 拼成 xxx-1/1
+    "suffixColon": "1:1",  // 拼成 xxx-1:1
     "videoEnabled": false
   },
   "16:9": {
@@ -458,9 +418,9 @@ const RATIO_MAP = {
     "2K": "2560x1440",
     "4K": "3840x2160",
     "8K": "10880x6120",
-    "suffixAxis": "16x9",
-    "suffixSlash": "16/9",
-    "suffixColon": "16:9",
+    "suffixAxis": "16x9",  // 拼成 xxx-16x9
+    "suffixSlash": "16/9",  // 拼成 xxx-16/9
+    "suffixColon": "16:9",  // 拼成 xxx-16:9
     "videoEnabled": true
   },
   "9:16": {
@@ -468,9 +428,9 @@ const RATIO_MAP = {
     "2K": "1440x2560",
     "4K": "2160x3840",
     "8K": "6120x10880",
-    "suffixAxis": "9x16",
-    "suffixSlash": "9/16",
-    "suffixColon": "9:16",
+    "suffixAxis": "9x16",  // 拼成 xxx-9x16
+    "suffixSlash": "9/16",  // 拼成 xxx-9/16
+    "suffixColon": "9:16",  // 拼成 xxx-9:16
     "videoEnabled": true
   },
   "4:3": {
@@ -478,9 +438,9 @@ const RATIO_MAP = {
     "2K": "2304x1728",
     "4K": "3264x2448",
     "8K": "9344x7008",
-    "suffixAxis": "4x3",
-    "suffixSlash": "4/3",
-    "suffixColon": "4:3",
+    "suffixAxis": "4x3",  // 拼成 xxx-4x3
+    "suffixSlash": "4/3",  // 拼成 xxx-4/3
+    "suffixColon": "4:3",  // 拼成 xxx-4:3
     "videoEnabled": false
   },
   "3:4": {
@@ -488,9 +448,9 @@ const RATIO_MAP = {
     "2K": "1728x2304",
     "4K": "2448x3264",
     "8K": "7008x9344",
-    "suffixAxis": "3x4",
-    "suffixSlash": "3/4",
-    "suffixColon": "3:4",
+    "suffixAxis": "3x4",  // 拼成 xxx-3x4
+    "suffixSlash": "3/4",  // 拼成 xxx-3/4
+    "suffixColon": "3:4",  // 拼成 xxx-3:4
     "videoEnabled": false
   },
   "3:2": {
@@ -498,9 +458,9 @@ const RATIO_MAP = {
     "2K": "2496x1664",
     "4K": "3504x2336",
     "8K": "9984x6656",
-    "suffixAxis": "3x2",
-    "suffixSlash": "3/2",
-    "suffixColon": "3:2",
+    "suffixAxis": "3x2",  // 拼成 xxx-3x2
+    "suffixSlash": "3/2",  // 拼成 xxx-3/2
+    "suffixColon": "3:2",  // 拼成 xxx-3:2
     "videoEnabled": false
   },
   "2:3": {
@@ -508,9 +468,9 @@ const RATIO_MAP = {
     "2K": "1664x2496",
     "4K": "2336x3504",
     "8K": "6656x9984",
-    "suffixAxis": "2x3",
-    "suffixSlash": "2/3",
-    "suffixColon": "2:3",
+    "suffixAxis": "2x3",  // 拼成 xxx-2x3
+    "suffixSlash": "2/3",  // 拼成 xxx-2/3
+    "suffixColon": "2:3",  // 拼成 xxx-2:3
     "videoEnabled": false
   },
   "5:4": {
@@ -518,9 +478,9 @@ const RATIO_MAP = {
     "2K": "2240x1792",
     "4K": "3200x2560",
     "8K": "9216x7424",
-    "suffixAxis": "5x4",
-    "suffixSlash": "5/4",
-    "suffixColon": "5:4",
+    "suffixAxis": "5x4",  // 拼成 xxx-5x4
+    "suffixSlash": "5/4",  // 拼成 xxx-5/4
+    "suffixColon": "5:4",  // 拼成 xxx-5:4
     "videoEnabled": false
   },
   "4:5": {
@@ -528,9 +488,9 @@ const RATIO_MAP = {
     "2K": "1792x2240",
     "4K": "2560x3200",
     "8K": "7424x9216",
-    "suffixAxis": "4x5",
-    "suffixSlash": "4/5",
-    "suffixColon": "4:5",
+    "suffixAxis": "4x5",  // 拼成 xxx-4x5
+    "suffixSlash": "4/5",  // 拼成 xxx-4/5
+    "suffixColon": "4:5",  // 拼成 xxx-4:5
     "videoEnabled": false
   },
   "21:9": {
@@ -538,9 +498,9 @@ const RATIO_MAP = {
     "2K": "3024x1296",
     "4K": "3696x1584",
     "8K": "12288x5120",
-    "suffixAxis": "21x9",
-    "suffixSlash": "21/9",
-    "suffixColon": "21:9",
+    "suffixAxis": "21x9",  // 拼成 xxx-21x9
+    "suffixSlash": "21/9",  // 拼成 xxx-21/9
+    "suffixColon": "21:9",  // 拼成 xxx-21:9
     "videoEnabled": false
   },
   "1:4": {
@@ -548,9 +508,9 @@ const RATIO_MAP = {
     "2K": "1024×4096",
     "4K": "2048×8192",
     "8K": "4096x16384",
-    "suffixAxis": "1x4",
-    "suffixSlash": "1/4",
-    "suffixColon": "1:4",
+    "suffixAxis": "1x4",  // 拼成 xxx-1x4
+    "suffixSlash": "1/4",  // 拼成 xxx-1/4
+    "suffixColon": "1:4",  // 拼成 xxx-1:4
     "videoEnabled": false
   },
   "4:1": {
@@ -558,9 +518,9 @@ const RATIO_MAP = {
     "2K": "4096×1024",
     "4K": "8192×2048",
     "8K": "16384x4096",
-    "suffixAxis": "4x1",
-    "suffixSlash": "4/1",
-    "suffixColon": "4:1",
+    "suffixAxis": "4x1",  // 拼成 xxx-4x1
+    "suffixSlash": "4/1",  // 拼成 xxx-4/1
+    "suffixColon": "4:1",  // 拼成 xxx-4:1
     "videoEnabled": false
   },
   "1:8": {
@@ -568,9 +528,9 @@ const RATIO_MAP = {
     "2K": "768×6144",
     "4K": "1536×12288",
     "8K": "2816x22528",
-    "suffixAxis": "1x8",
-    "suffixSlash": "1/8",
-    "suffixColon": "1:8",
+    "suffixAxis": "1x8",  // 拼成 xxx-1x8
+    "suffixSlash": "1/8",  // 拼成 xxx-1/8
+    "suffixColon": "1:8",  // 拼成 xxx-1:8
     "videoEnabled": false
   },
   "8:1": {
@@ -578,9 +538,9 @@ const RATIO_MAP = {
     "2K": "12288×1536",
     "4K": "12288×1536",
     "8K": "22528x2816",
-    "suffixAxis": "8x1",
-    "suffixSlash": "8/1",
-    "suffixColon": "8:1",
+    "suffixAxis": "8x1",  // 拼成 xxx-8x1
+    "suffixSlash": "8/1",  // 拼成 xxx-8/1
+    "suffixColon": "8:1",  // 拼成 xxx-8:1
     "videoEnabled": false
   }
 };
@@ -592,7 +552,7 @@ const PROFILE = {
   "ossAttempts": 3,
   "ossMaxFailures": 5,
   "ossFailureAction": "fallback_success",
-  "mediaProxyBaseUrl": "https://zexapi.com/agent-api",
+  "mediaProxyBaseUrl": "https://zygapi.com/agent-api",
   "upstreamSecondaryPath": "cdn_url",
   "ossResultPath": "url",
   "ossSecondaryResultPath": "",
@@ -613,10 +573,17 @@ const PROFILE = {
   "createQuery": {},
   "byReferenceImage": null,
   "queryMethod": "GET",
+  // 轮询 GET：queryPath + queryQuery，例如 /v1/videos/{id}?detail=true。手改这两行。
   "queryPath": "/v1/videos/{id}",
   "queryQuery": {},
   "taskIdPath": "id",
+  // 上游成功地址：手改这一行（点路径，例如 detail.data[0].origin_url）
   "resultPath": "url",
+  "asyncImageResults": {
+    "collection": "data",
+    "address": "url",
+    "urlArrayFirst": true
+  },
   "aspectAccept": [
     "aspect_ratio",
     "aspectRatio",
@@ -661,6 +628,13 @@ const PROFILE = {
       "from": "use_preset",
       "to": "use_preset",
       "value": ""
+    },
+    {
+      "kind": "copy",
+      "from": "metadata",
+      "to": "metadata",
+      "value": "",
+      "metadataFallback": true
     }
   ],
   "models": [
@@ -668,38 +642,16 @@ const PROFILE = {
       "downstream": "gpt-image-2",
       "upstream": "gpt-image-2",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -720,6 +672,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -737,38 +690,16 @@ const PROFILE = {
       "downstream": "gpt-image-2-2K",
       "upstream": "gpt-image-2-2K",
       "resolution": "2K",
-      "supportedResolutions": [
-        "2K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["2K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -789,6 +720,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -806,38 +738,16 @@ const PROFILE = {
       "downstream": "gpt-image-2-4K",
       "upstream": "gpt-image-2-4K",
       "resolution": "4K",
-      "supportedResolutions": [
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -858,148 +768,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2-medium",
-      "upstream": "gpt-image-2-medium",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "const",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2-vip",
-      "upstream": "gpt-image-2-vip",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "copy",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1017,38 +786,16 @@ const PROFILE = {
       "downstream": "gpt-image-2.5",
       "upstream": "gpt-image-2.5",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1069,6 +816,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1086,40 +834,16 @@ const PROFILE = {
       "downstream": "gpt-image-2.6",
       "upstream": "gpt-image-2.6",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1140,6 +864,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1157,38 +882,16 @@ const PROFILE = {
       "downstream": "gpt-image-2.6-2K",
       "upstream": "gpt-image-2.6-2K",
       "resolution": "2K",
-      "supportedResolutions": [
-        "2K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["2K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1209,6 +912,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1226,38 +930,16 @@ const PROFILE = {
       "downstream": "gpt-image-2.6-4K",
       "upstream": "gpt-image-2.6-4K",
       "resolution": "4K",
-      "supportedResolutions": [
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1278,6 +960,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1295,40 +978,16 @@ const PROFILE = {
       "downstream": "gpt-image-2.6-gif",
       "upstream": "gpt-image-2.6-gif",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1349,574 +1008,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.5-flare",
-      "upstream": "gpt-image-2.5-flare",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "const",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.6-flare",
-      "upstream": "gpt-image-2.6-flare",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "const",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.5-flare-vip",
-      "upstream": "gpt-image-2.5-flare-vip",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "copy",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.6-flare-vip",
-      "upstream": "gpt-image-2.6-flare-vip",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "copy",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.5-sunburst",
-      "upstream": "gpt-image-2.5-sunburst",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "const",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.6-sunburst",
-      "upstream": "gpt-image-2.6-sunburst",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "const",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.5-sunburst-vip",
-      "upstream": "gpt-image-2.5-sunburst-vip",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "copy",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
-      "maxReferenceVideos": 1,
-      "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
-      "inputVideoReserveSeconds": 15,
-      "inputVideoMaxSeconds": 15,
-      "inputVideoSecondsPath": "usage.input_seconds",
-      "audioField": "",
-      "maxReferenceAudios": 1,
-      "billByAudio": false,
-      "audioRequestField": "generate_audio",
-      "audioOutputField": "",
-      "defaultAudio": true
-    },
-    {
-      "downstream": "gpt-image-2.6-sunburst-vip",
-      "upstream": "gpt-image-2.6-sunburst-vip",
-      "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
-      "duration": false,
-      "firstLastFrameMode": "off",
-      "sendMode": "pixel",
-      "suffixStyle": "axis",
-      "defaultAspect": "omit",
-      "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
-      "imageField": "images",
-      "firstFrameField": "",
-      "lastFrameField": "",
-      "sendSize": true,
-      "sendAspect": false,
-      "sendImageSize": false,
-      "aspectField": "",
-      "imageSizeField": "",
-      "videoSizeMap": {},
-      "qualityMode": "copy",
-      "qualityValue": "medium",
-      "sendQuality": true,
-      "sendSeconds": false,
-      "secondsUpstream": "off",
-      "defaultSeconds": 0,
-      "minSeconds": 4,
-      "billBySeconds": false,
-      "requestCountField": "request_count",
-      "billByImageCount": false,
-      "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -1934,40 +1026,16 @@ const PROFILE = {
       "downstream": "nano_banana_2",
       "upstream": "nano_banana_2",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -1988,6 +1056,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2005,38 +1074,16 @@ const PROFILE = {
       "downstream": "nano-banana-2.1",
       "upstream": "nano-banana-2.1",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2057,6 +1104,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2074,38 +1122,16 @@ const PROFILE = {
       "downstream": "nano-banana-2.1-2K",
       "upstream": "nano-banana-2.1-2K",
       "resolution": "2K",
-      "supportedResolutions": [
-        "2K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["2K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2126,6 +1152,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2143,38 +1170,16 @@ const PROFILE = {
       "downstream": "nano-banana-2.1-4K",
       "upstream": "nano-banana-2.1-4K",
       "resolution": "4K",
-      "supportedResolutions": [
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2195,6 +1200,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2212,40 +1218,16 @@ const PROFILE = {
       "downstream": "gemini-3.1-flash-image",
       "upstream": "gemini-3.1-flash-image",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2266,6 +1248,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2283,40 +1266,16 @@ const PROFILE = {
       "downstream": "gemini-3-pro-image",
       "upstream": "gemini-3-pro-image",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2337,6 +1296,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2354,40 +1314,16 @@ const PROFILE = {
       "downstream": "gemini-nano-banana-2.1",
       "upstream": "gemini-nano-banana-2.1",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2408,6 +1344,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2425,38 +1362,16 @@ const PROFILE = {
       "downstream": "nano_banana_2-2K",
       "upstream": "nano_banana_2-2K",
       "resolution": "2K",
-      "supportedResolutions": [
-        "2K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["2K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2477,6 +1392,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2494,38 +1410,16 @@ const PROFILE = {
       "downstream": "nano_banana_2-4K",
       "upstream": "nano_banana_2-4K",
       "resolution": "4K",
-      "supportedResolutions": [
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2546,6 +1440,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2563,38 +1458,16 @@ const PROFILE = {
       "downstream": "nano_banana_pro-1K",
       "upstream": "nano_banana_pro-1K",
       "resolution": "1K",
-      "supportedResolutions": [
-        "1K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["1K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2615,6 +1488,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2632,38 +1506,16 @@ const PROFILE = {
       "downstream": "nano_banana_pro-2K",
       "upstream": "nano_banana_pro-2K",
       "resolution": "2K",
-      "supportedResolutions": [
-        "2K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["2K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2684,6 +1536,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2701,38 +1554,16 @@ const PROFILE = {
       "downstream": "nano_banana_pro-4K",
       "upstream": "nano_banana_pro-4K",
       "resolution": "4K",
-      "supportedResolutions": [
-        "4K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "ratio_only",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2753,6 +1584,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2769,42 +1601,17 @@ const PROFILE = {
     {
       "downstream": "gemini-nano-banana-3",
       "upstream": "gemini-nano-banana-3",
-      "resolution": "4K",
-      "supportedResolutions": [
-        "1K",
-        "2K",
-        "4K",
-        "8K"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "resolution": "1K",
+      "supportedResolutions": ["1K","2K","4K","8K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "image",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2825,6 +1632,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2842,40 +1650,16 @@ const PROFILE = {
       "downstream": "omni_flash-10s",
       "upstream": "omni_flash-10s",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2884,32 +1668,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -2921,6 +1680,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -2938,34 +1698,16 @@ const PROFILE = {
       "downstream": "omni_flash-10s-fl",
       "upstream": "omni_flash-10s-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -2974,32 +1716,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3011,6 +1728,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3028,34 +1746,16 @@ const PROFILE = {
       "downstream": "omni_flash-hd-10s",
       "upstream": "omni_flash-hd-10s",
       "resolution": "1080p",
-      "supportedResolutions": [
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["1080p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3064,32 +1764,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3101,6 +1776,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3118,34 +1794,16 @@ const PROFILE = {
       "downstream": "omni_flash-hd-10s-fl",
       "upstream": "omni_flash-hd-10s-fl",
       "resolution": "1080p",
-      "supportedResolutions": [
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["1080p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3154,32 +1812,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3191,6 +1824,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3208,46 +1842,16 @@ const PROFILE = {
       "downstream": "omni_1_2_flash-10s",
       "upstream": "omni_1_2_flash-10s",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3256,32 +1860,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3293,6 +1872,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3310,46 +1890,16 @@ const PROFILE = {
       "downstream": "omni_1_2_flash-10s-fl",
       "upstream": "omni_1_2_flash-10s-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3358,32 +1908,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3395,6 +1920,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3412,46 +1938,16 @@ const PROFILE = {
       "downstream": "omni_1_2_flash-hd-10s",
       "upstream": "omni_1_2_flash-hd-10s",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3460,32 +1956,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3497,6 +1968,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3514,46 +1986,16 @@ const PROFILE = {
       "downstream": "omni_1_2_flash-hd-10s-fl",
       "upstream": "omni_1_2_flash-hd-10s-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3562,32 +2004,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3599,6 +2016,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3616,46 +2034,16 @@ const PROFILE = {
       "downstream": "omni_1_2_flash-15s",
       "upstream": "omni_1_2_flash-15s",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3664,32 +2052,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3701,6 +2064,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3718,41 +2082,16 @@ const PROFILE = {
       "downstream": "omni_flash",
       "upstream": "omni_flash",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p",
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p","1080p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3761,43 +2100,19 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
       "sendSeconds": false,
       "secondsUpstream": "passthrough",
       "defaultSeconds": 15,
-      "minSeconds": 3,
+      "minSeconds": 4,
       "billBySeconds": true,
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3815,34 +2130,16 @@ const PROFILE = {
       "downstream": "veo_3_1-lite",
       "upstream": "veo_3_1-lite",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3851,32 +2148,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3888,6 +2160,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3905,34 +2178,16 @@ const PROFILE = {
       "downstream": "veo_3_1-lite-fl",
       "upstream": "veo_3_1-lite-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -3941,32 +2196,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -3978,6 +2208,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -3995,34 +2226,16 @@ const PROFILE = {
       "downstream": "veo_3_1-lite-hd",
       "upstream": "veo_3_1-lite-hd",
       "resolution": "1080p",
-      "supportedResolutions": [
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["1080p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4031,32 +2244,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4068,6 +2256,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4085,34 +2274,16 @@ const PROFILE = {
       "downstream": "veo_3_1-lite-hd-fl",
       "upstream": "veo_3_1-lite-hd-fl",
       "resolution": "1080p",
-      "supportedResolutions": [
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["1080p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4121,32 +2292,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4158,6 +2304,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4175,34 +2322,16 @@ const PROFILE = {
       "downstream": "veo_3_1-fast",
       "upstream": "veo_3_1-fast",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4211,32 +2340,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4248,6 +2352,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4265,36 +2370,16 @@ const PROFILE = {
       "downstream": "muse-video",
       "upstream": "muse-video",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p",
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1"
-      ],
+      "supportedResolutions": ["720p","1080p"],
+      "videoAspectRatios": ["16:9","9:16","1:1"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4303,32 +2388,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4340,6 +2400,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4357,34 +2418,16 @@ const PROFILE = {
       "downstream": "veo_3_1-fast-fl",
       "upstream": "veo_3_1-fast-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16"
-      ],
+      "supportedResolutions": ["720p"],
+      "videoAspectRatios": ["16:9","9:16"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4393,32 +2436,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4430,6 +2448,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4447,36 +2466,16 @@ const PROFILE = {
       "downstream": "muse-video-fl",
       "upstream": "muse-video-fl",
       "resolution": "720p",
-      "supportedResolutions": [
-        "720p",
-        "1080p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1"
-      ],
+      "supportedResolutions": ["720p","1080p"],
+      "videoAspectRatios": ["16:9","9:16","1:1"],
       "duration": false,
       "firstLastFrameMode": "off",
       "sendMode": "pixel",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4485,32 +2484,7 @@ const PROFILE = {
       "sendImageSize": false,
       "aspectField": "",
       "imageSizeField": "",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4522,6 +2496,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4539,50 +2514,16 @@ const PROFILE = {
       "downstream": "grok-imagine-video-1.5",
       "upstream": "grok-imagine-video-1.5",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4591,32 +2532,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4628,6 +2544,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4645,50 +2562,16 @@ const PROFILE = {
       "downstream": "grok-imagine-video-1.5-lite",
       "upstream": "grok-imagine-video-1.5-lite",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4697,32 +2580,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4734,6 +2592,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4751,50 +2610,16 @@ const PROFILE = {
       "downstream": "grok-imagine-video-1.5-fast",
       "upstream": "grok-imagine-video-1.5-fast",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4803,32 +2628,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4840,6 +2640,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4857,51 +2658,16 @@ const PROFILE = {
       "downstream": "seedance-2.0",
       "upstream": "seedance-2.0",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -4910,32 +2676,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -4947,6 +2688,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -4964,51 +2706,16 @@ const PROFILE = {
       "downstream": "seedance-2.0-fast",
       "upstream": "seedance-2.0-fast",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5017,32 +2724,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5054,6 +2736,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5071,51 +2754,16 @@ const PROFILE = {
       "downstream": "seedance-2.5",
       "upstream": "seedance-2.5",
       "resolution": "720p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5124,32 +2772,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5161,6 +2784,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5178,50 +2802,16 @@ const PROFILE = {
       "downstream": "seedance-2.5-10s",
       "upstream": "seedance-2.5-10s",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5230,32 +2820,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5267,6 +2832,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5284,50 +2850,16 @@ const PROFILE = {
       "downstream": "seedance-2.5-15s",
       "upstream": "seedance-2.5-15s",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5336,32 +2868,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5373,6 +2880,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5390,50 +2898,16 @@ const PROFILE = {
       "downstream": "seedance-2.5-30s",
       "upstream": "seedance-2.5-30s",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p",
-        "720p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4"
-      ],
+      "supportedResolutions": ["480p","720p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5442,32 +2916,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5479,6 +2928,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5496,50 +2946,16 @@ const PROFILE = {
       "downstream": "seedance-2.0-mini",
       "upstream": "seedance-2.0-mini",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5548,32 +2964,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5585,6 +2976,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": true,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5602,51 +2994,16 @@ const PROFILE = {
       "downstream": "minimax-h3-max",
       "upstream": "minimax-h3-max",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p",
-        "768p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p","768p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5655,32 +3012,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5692,6 +3024,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -5709,51 +3042,16 @@ const PROFILE = {
       "downstream": "minimax-h3",
       "upstream": "minimax-h3",
       "resolution": "480p",
-      "supportedResolutions": [
-        "480p",
-        "768p"
-      ],
-      "videoAspectRatios": [
-        "16:9",
-        "9:16",
-        "1:1",
-        "4:3",
-        "3:4",
-        "21:9"
-      ],
+      "supportedResolutions": ["480p","768p"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
       "duration": false,
       "firstLastFrameMode": "passthrough",
       "sendMode": "tier_plus_ratio",
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images",
-          "outputMode": "array"
-        },
-        {
-          "kind": "videos_all",
-          "from": "",
-          "to": "videos",
-          "outputMode": "array"
-        },
-        {
-          "kind": "audios_all",
-          "from": "",
-          "to": "audios",
-          "outputMode": "array"
-        }
-      ],
-      "imageMaps": [
-        {
-          "kind": "images_all",
-          "from": "",
-          "to": "images"
-        }
-      ],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
       "lastFrameField": "",
@@ -5762,32 +3060,7 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "resolution",
-      "videoSizeMap": {
-        "480p": {
-          "16:9": "854x480",
-          "9:16": "480x854"
-        },
-        "720p": {
-          "16:9": "1280x720",
-          "9:16": "720x1280"
-        },
-        "768p": {
-          "16:9": "1366x768",
-          "9:16": "768x1366"
-        },
-        "1080p": {
-          "16:9": "1920x1080",
-          "9:16": "1080x1920"
-        },
-        "2K": {
-          "16:9": "2560x1440",
-          "9:16": "1440x2560"
-        },
-        "4K": {
-          "16:9": "3840x2160",
-          "9:16": "2160x3840"
-        }
-      },
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
       "qualityMode": "off",
       "qualityValue": "medium",
       "sendQuality": false,
@@ -5799,6 +3072,7 @@ const PROFILE = {
       "requestCountField": "request_count",
       "billByImageCount": false,
       "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
@@ -6249,7 +3523,7 @@ function stripSecondsFromModelName(name) {
 }
 function firstLastFrameMode(row) {
   const mode = row && row.firstLastFrameMode;
-  if (mode === "off" || mode === "passthrough" || mode === "model_suffix" || mode === "top_level_field") return mode;
+  if (mode === "off" || mode === "passthrough" || mode === "model_suffix" || mode === "top_level_field" || mode === "content_roles") return mode;
   return row && row.firstLastFrame === true ? "model_suffix" : "off";
 }
 function booleanRequestValue(value) {
@@ -6859,8 +4133,158 @@ function applyGeneratedAudioSwitch(body, row, req) {
     setOutgoingPath(body, outputField, requestBoolean(req, trimmed(row.audioRequestField) || "generate_audio", row.defaultAudio !== false));
   }
 }
+function mediaItemShape(map) {
+  const shape = map && map.itemShape;
+  return shape === "string_object" || shape === "content_part" ? shape : "url";
+}
+function mediaUrlKey(kind, value) {
+  const name = String(kind || "");
+  if (name.indexOf("videos_") === 0) return "video_url";
+  if (name.indexOf("audios_") === 0) return "audio_url";
+  if (name.indexOf("images_") === 0) return "image_url";
+  if (isAudioReference(value)) return "audio_url";
+  if (isVideoReference(value)) return "video_url";
+  return "image_url";
+}
+function requestFlag(value) {
+  if (value === true) return true;
+  if (typeof value !== "string") return false;
+  return trimmed(value).toLowerCase() === "true";
+}
+function downstreamUsesFrames(req) {
+  return !!(req && (requestFlag(req.first_last_frame) || requestFlag(req.firstLastFrame)));
+}
+function mediaAddress(value) {
+  if (typeof value === "string") return trimmed(value);
+  if (!value || typeof value !== "object") return "";
+  return typeof value.url === "string" ? trimmed(value.url) : "";
+}
+function contentPartAddress(item) {
+  if (!item || typeof item !== "object") return "";
+  const nested = [item.image_url, item.video_url, item.audio_url];
+  for (let i = 0; i < nested.length; i++) {
+    const entry = nested[i];
+    if (typeof entry === "string" && trimmed(entry)) return trimmed(entry);
+    const address = mediaAddress(entry);
+    if (address) return address;
+  }
+  return mediaAddress(item);
+}
+function downstreamRoleQueues(req) {
+  const queues = {};
+  const content = req && req.content;
+  if (!Array.isArray(content)) return queues;
+  for (let i = 0; i < content.length; i++) {
+    const item = content[i];
+    if (!item || typeof item !== "object") continue;
+    const role = trimmed(item.role);
+    const address = contentPartAddress(item);
+    if (!role || !address) continue;
+    if (!queues[address]) queues[address] = [];
+    queues[address].push(role);
+  }
+  return queues;
+}
+function takeDownstreamRole(queues, value) {
+  const address = mediaAddress(value);
+  const roles = address && queues[address];
+  if (!roles || !roles.length) return "";
+  return roles.shift();
+}
+function fallbackContentRole(key) {
+  if (key === "video_url") return "reference_video";
+  if (key === "audio_url") return "reference_audio";
+  return "reference_image";
+}
+function wrapMediaItem(map, value, frameIndex, downstreamRole, frames) {
+  const kind = String((map && map.kind) || "");
+  const key = trimmed(map && map.valueKey) || mediaUrlKey(kind, value);
+  if (mediaItemShape(map) === "string_object") {
+    const item = {};
+    item[key] = value;
+    return item;
+  }
+  const item = { type: key };
+  item[key] = { url: value };
+  const configured = trimmed(map && map.role);
+  const fallback = fallbackContentRole(key);
+  const automatic = !configured || configured === fallback;
+  let role = downstreamRole || "";
+  if (!role && (kind === "images_first" || kind === "visual_first")) role = "first_frame";
+  else if (!role && (kind === "images_second" || kind === "visual_second")) role = "last_frame";
+  else if (!role && frames && automatic && key === "image_url" && frameIndex === 0) role = "first_frame";
+  else if (!role && frames && automatic && key === "image_url" && frameIndex === 1) role = "last_frame";
+  if (!role) role = configured || fallback;
+  item.role = role;
+  return item;
+}
+function appendContentParts(body, path, parts) {
+  const current = getPath(body, path);
+  const existing = Array.isArray(current) ? current.slice() : [];
+  for (let i = 0; i < parts.length; i++) existing.push(parts[i]);
+  setOutgoingPath(body, path, existing);
+}
+function contentFrameRowsClaimed(map, maps) {
+  const to = trimmed(map && map.to);
+  for (let i = 0; i < maps.length; i++) {
+    const other = maps[i] || {};
+    if (other === map) continue;
+    if (mediaItemShape(other) !== "content_part" || trimmed(other.to) !== to) continue;
+    const kind = String(other.kind || "");
+    if (kind.slice(-6) === "_first" || kind.slice(-7) === "_second") return true;
+  }
+  return false;
+}
+function skipContentFrames(map, maps, values) {
+  if (mediaItemShape(map) !== "content_part" || map.outputMode === "legacy") return values;
+  const kind = String(map.kind || "");
+  if (kind !== "images_all" && kind !== "visual_all" && kind !== "media_all") return values;
+  const to = trimmed(map.to);
+  let skipFirst = false;
+  let skipSecond = false;
+  for (let i = 0; i < maps.length; i++) {
+    const other = maps[i] || {};
+    if (mediaItemShape(other) !== "content_part" || trimmed(other.to) !== to) continue;
+    const otherKind = String(other.kind || "");
+    if (kind === "images_all") {
+      if (otherKind === "images_first") skipFirst = true;
+      if (otherKind === "images_second") skipSecond = true;
+    } else {
+      if (otherKind === "images_first" || otherKind === "visual_first") skipFirst = true;
+      if (otherKind === "images_second" || otherKind === "visual_second") skipSecond = true;
+    }
+  }
+  if (!skipFirst && !skipSecond) return values;
+  const rest = [];
+  for (let n = 0; n < values.length; n++) {
+    if (n === 0 && skipFirst) continue;
+    if (n === 1 && skipSecond) continue;
+    rest.push(values[n]);
+  }
+  return rest;
+}
+function placeContentPrompt(body, row) {
+  const maps = configuredMediaMaps(row);
+  let target = "";
+  for (let i = 0; i < maps.length; i++) {
+    const map = maps[i] || {};
+    if (map.kind !== "copy" && mediaItemShape(map) === "content_part" && trimmed(map.to)) {
+      target = trimmed(map.to);
+      break;
+    }
+  }
+  if (!target) return;
+  const prompt = typeof body.prompt === "string" ? body.prompt : "";
+  delete body.prompt;
+  const current = getPath(body, target);
+  const parts = Array.isArray(current) ? current.slice() : [];
+  if (trimmed(prompt) || !parts.length) parts.unshift({ type: "text", text: prompt });
+  setOutgoingPath(body, target, parts);
+}
 function applyMediaMappings(body, row, req, groups) {
   const maps = configuredMediaMaps(row);
+  const roleQueues = downstreamRoleQueues(req);
+  const frames = downstreamUsesFrames(req);
   for (let i = 0; i < maps.length; i++) {
     const map = maps[i] || {};
     const to = trimmed(map.to);
@@ -6887,8 +4311,27 @@ function applyMediaMappings(body, row, req, groups) {
       }
       values = rest;
     }
-    const value = mappedMediaValue(map, values);
-    if (value !== undefined) setOutgoingPath(body, to, value);
+    values = skipContentFrames(map, maps, values);
+    if (mediaItemShape(map) === "url") {
+      const value = mappedMediaValue(map, values);
+      if (value !== undefined) setOutgoingPath(body, to, value);
+      continue;
+    }
+    const picked = mappedMediaValue(map, values);
+    if (picked === undefined) continue;
+    const list = Array.isArray(picked) ? picked : [picked];
+    const wrapped = [];
+    let imageCount = 0;
+    const mapFrames = frames && !contentFrameRowsClaimed(map, maps);
+    for (let n = 0; n < list.length; n++) {
+      const itemKey = mediaUrlKey(String(map.kind || ""), list[n]);
+      const frameIndex = itemKey === "image_url" ? imageCount : -1;
+      if (itemKey === "image_url") imageCount += 1;
+      wrapped.push(wrapMediaItem(map, list[n], frameIndex, takeDownstreamRole(roleQueues, list[n]), mapFrames));
+    }
+    if (mediaItemShape(map) === "content_part") appendContentParts(body, to, wrapped);
+    else if (Array.isArray(picked)) setOutgoingPath(body, to, wrapped);
+    else setOutgoingPath(body, to, wrapped[0]);
   }
 }
 function appendMediaMultipartParts(parts, row, groups) {
@@ -7117,12 +4560,25 @@ function writeImageCount(body, row, req) {
   if (hasN) body.n = count;
   else body.image_count = count;
 }
-function applyExtraFields(body, req) {
+function mapsMetadataPath(value) {
+  return /^metadata(?:$|[.\[])/.test(trimmed(value));
+}
+function applyExtraFields(body, req, row) {
   const fields = PROFILE.extraFields || [];
+  const mediaMaps = row ? (row.mediaMaps || []).concat(row.imageMaps || []) : [];
   for (let i = 0; i < fields.length; i++) {
     const field = fields[i];
     const to = trimmed(field && field.to);
     if (!to || to === "model" || to === "prompt") continue;
+    if (field.metadataFallback && (
+      Object.prototype.hasOwnProperty.call(body, "metadata") ||
+      fields.some(function (other) {
+        return !other.metadataFallback && (trimmed(other.to) === "metadata" || (other.kind === "copy" && trimmed(other.from) === "metadata"));
+      }) ||
+      mediaMaps.some(function (map) {
+        return map && (mapsMetadataPath(map.to) || (map.kind === "copy" && mapsMetadataPath(map.from)));
+      })
+    )) continue;
     if (field.kind === "const") {
       if (field.value != null && String(field.value) !== "") body[to] = field.value;
       continue;
@@ -7222,6 +4678,7 @@ export function buildSubmitRequest(ctx) {
     applyGeneratedAudioSwitch(body, row, req);
     if (!useMultipart) {
       applyMediaMappings(body, row, req, mediaGroups(imageUrls, videoUrls, audios, mediaFiles, true));
+      placeContentPrompt(body, row);
     } else {
       applyMediaMappings(body, row, req, mediaGroups([], [], [], null, false));
     }
@@ -7241,7 +4698,7 @@ export function buildSubmitRequest(ctx) {
       }
     }
   }
-  applyExtraFields(body, req);
+  applyExtraFields(body, req, row);
   if (resolved.firstLastFrame !== undefined) body.first_last_frame = resolved.firstLastFrame;
   writeResponseFormat(body, req);
   writeOutgoingSeconds(body, row, resolved.seconds, req);
@@ -7278,12 +4735,26 @@ export function buildSubmitRequest(ctx) {
   return descriptor;
 }
 
-export function parseSubmitResponse(_ctx, response) {
+function legacyImageResultsparseSubmitResponse(ctx, response) {
   const body = response.body || {};
   const configuredId = getPath(body, PROFILE.taskIdPath);
   const id = configuredId || body.id || body.task_id || body.taskId || (body.data && (body.data.id || body.data.task_id));
-  if (!id) throw new Error("upstream task id is empty");
-  return { taskId: String(id), taskData: body };
+  if (id) return { taskId: String(id), taskData: body };
+  if (PROFILE.acceptSubmitResult) {
+    const url = pickResultUrl(body);
+    if (url) {
+      const taskId = String((ctx && ctx.publicTaskId) || "image");
+      if (!trimmed(OSS_URL)) return { taskId: taskId, taskData: body, immediate: { status: "SUCCESS", progress: "100%", url: url } };
+      return { taskId: taskId, taskData: body };
+    }
+    let message = "";
+    const err = body.error;
+    if (typeof err === "string") message = String(err).trim();
+    else if (err && typeof err === "object") message = String(err.message || "").trim();
+    if (!message) message = String(body.message || "").trim();
+    if (message) throw new Error(message);
+  }
+  throw new Error("upstream task id is empty");
 }
 
 // OSS 无 URL 时最多打这么多次图床，满了回退上游地址。手改这一行。
@@ -7419,7 +4890,7 @@ export function extractUsageOnComplete(task, result, body) {
   return { input_video_seconds: seconds };
 }
 
-export function listArtifacts(task) {
+function legacyImageResultslistArtifacts(task) {
   if (task.status !== "SUCCESS") return [];
   const requestBody = (task && (task.requestBody || task.request_body)) || {};
   const properties = (task && task.properties) || {};
@@ -7445,7 +4916,7 @@ export function listArtifacts(task) {
   return [{ key: "result", type: type }];
 }
 
-export function buildContentRequest(ctx) {
+function legacyImageResultsbuildContentRequest(ctx) {
   const url = pickResultUrl(ctx.data) || (ctx.state && ctx.state.ossUrl);
   if (!url) throw new Error("artifact_not_found");
   return { url: url, method: "GET", credentialless: true };
@@ -7705,3 +5176,231 @@ if (PROFILE.downstreamImageSync === true) {
   protocols.openai_image.render = withVisualDownstreamUsage(protocols.openai_image.render, "openai_image");
   protocols.openai_responses.renderFinal = withVisualDownstreamUsage(protocols.openai_responses.renderFinal);
 }
+
+// Visual asynchronous image results
+
+// Async public media result addresses
+
+function writePublicVideoAddresses(result, urls) {
+  delete result.async_image_outputs;
+  delete result.async_video_outputs;
+  if (urls.length > 1) {
+    ["cdn_url", "r2Url", "cdnurl", "download_url", "urls"].forEach(function (field) { delete result[field]; });
+    const fields = configuredResultFields(PROFILE.resultFields, "").concat(
+      configuredResultFields(PROFILE.secondaryResultFields, "")
+    );
+    fields.forEach(function (field) {
+      if (typeof result[field] === "string" && httpAddress(result[field])) delete result[field];
+    });
+  }
+  result.image_url = urls[0];
+  result.video_url = urls[0];
+  result.url = urls.length === 1 ? urls[0] : urls;
+}
+
+export function parseSubmitResponse(ctx, response) {
+  const result = legacyImageResultsparseSubmitResponse(ctx, response);
+  if (!PROFILE.asyncImageResults) return result;
+  const row = findModel(ctx.model, ctx.requestBody || {}) || findModel(ctx.upstreamModel, ctx.requestBody || {});
+  const passthrough = !trimmed(OSS_URL);
+  if (!row || (!passthrough && (row.billByInputVideoSeconds === true || row.downstream !== PROFILE.asyncImageResults.model))) return result;
+  const body = response.body || {};
+  const id = getPath(body, PROFILE.taskIdPath) || body.id || body.task_id || body.taskId || getPath(body, "data.id") || getPath(body, "data.task_id");
+  if (!id) return result;
+  const paths = PROFILE.asyncImageResults;
+  if (passthrough) {
+    return Object.assign({}, result, {state: Object.assign({}, result.state, {asyncMediaPassthrough: row.objectType})});
+  }
+  const state = Object.assign({}, result.state, {asyncImageResults: {
+    collection: paths.collection.trim(), address: paths.address.trim(),
+    urlArrayFirst: paths.urlArrayFirst === true,
+    publicResultURLs: true,
+    mediaKind: row.objectType,
+    transfer: {
+      OSSURL: OSS_URL, OSSResultPath: PROFILE.ossResultPath, OSSSecondaryResultPath: PROFILE.ossSecondaryResultPath,
+      OSSTimeoutSeconds: PROFILE.ossTimeoutSeconds, OSSMaxFailures: PROFILE.ossMaxFailures,
+      ResultPath: PROFILE.resultPath, ResultFields: PROFILE.resultFields, SecondaryResultFields: PROFILE.secondaryResultFields
+    }
+  }});
+  return Object.assign({}, result, {state: state});
+}
+
+const legacyImageResultsParse = parseTaskResult;
+parseTaskResult = function (ctx, body, response) {
+  if (ctx.state && ctx.state.asyncMediaPassthrough) {
+    const status = mapStatus(body && (body.status || body.state || (body.data && body.data.status)));
+    if (!status || status === "SUCCESS") {
+      const outputs = asyncPassthroughOutputs({data: body}, status === "SUCCESS");
+      if (outputs) return {status: "SUCCESS", progress: "100%", url: outputs[0].url};
+      if (status === "SUCCESS") return {status: "FAILURE", progress: "100%", reason: "上游成品缺少有效地址"};
+    }
+    if (status === "FAILURE") return legacyImageResultsParse(ctx, body, response);
+    return {status: status || "IN_PROGRESS"};
+  }
+  if (ctx.state && ctx.state.asyncImageResults) {
+    const status = mapStatus(body && (body.status || body.state || (body.data && body.data.status)));
+    if (status === "FAILURE") return legacyImageResultsParse(ctx, body, response);
+    return {status: "IN_PROGRESS", progress: "99%"};
+  }
+  return legacyImageResultsParse(ctx, body, response);
+};
+
+function asyncPassthroughOutputs(task, allowKnownAddress) {
+  const paths = PROFILE.asyncImageResults;
+  const data = task && task.data;
+  if (!paths || !data || trimmed(OSS_URL)) return null;
+  let value = getPath(data, paths.collection);
+  if (paths.urlArrayFirst === true) {
+    value = [data.url, value, getPath(value, paths.address)].find(function (candidate) {
+      return Array.isArray(candidate) && candidate.length > 0;
+    }) || pickResultUrl(data) || (allowKnownAddress !== false && knownAddress(data));
+  } else if (!Array.isArray(value) && (typeof value !== "string" || !value.trim())) {
+    value = getPath(value, paths.address) || data.url || data.image_url || data.video_url;
+  }
+  const candidates = Array.isArray(value) ? value : [value];
+  if (!candidates.length) return null;
+  const outputs = [];
+  for (let i = 0; i < candidates.length; i++) {
+    const item = candidates[i];
+    const url = trimmed(typeof item === "string" ? item : getPath(item, paths.address));
+    if (!/^https?:\/\/[^\s<>]+$/i.test(url)) return null;
+    outputs.push({url: url});
+  }
+  return outputs;
+}
+
+function asyncHostedOutputs(task, field) {
+  const outputs = task && task.data && task.data[field];
+  if (!Array.isArray(outputs) || !outputs.length) return null;
+  return outputs.every(function (output) {
+    return output && typeof output.url === "string" && /^https?:\/\/[^\s<>]+$/i.test(output.url);
+  }) ? outputs : null;
+}
+
+function asyncPublishedHostedOutputs(task) {
+  const data = task && task.data;
+  if (!PROFILE.asyncImageResults || !trimmed(OSS_URL) || !data) return null;
+  if (Array.isArray(data.url) && data.url.length && data.url.every(function (url) {
+    return typeof url === "string" && /^https?:\/\/[^\s<>]+$/i.test(url);
+  })) {
+    return data.url.map(function (url) { return {url: url}; });
+  }
+  if (typeof data.url !== "string" || !httpAddress(data.url) || data.image_url !== data.url || data.video_url !== data.url) return null;
+  const primary = configuredResultFields(PROFILE.resultFields, "url,image_url,video_url");
+  const secondaryFields = configuredResultFields(PROFILE.secondaryResultFields, "cdn_url");
+  for (let i = 0; i < secondaryFields.length; i++) {
+    if (primary.indexOf(secondaryFields[i]) !== -1) continue;
+    const secondary = readHttpPath(data, secondaryFields[i]);
+    if (secondary) return [{url: data.url, cdn_url: secondary}];
+  }
+  return [{url: data.url}];
+}
+
+function asyncMediaOutputs(task) {
+  return asyncHostedOutputs(task, "async_image_outputs") || asyncHostedOutputs(task, "async_video_outputs") || asyncPublishedHostedOutputs(task) || asyncPassthroughOutputs(task);
+}
+
+const legacyImageResultsRender = protocols.openai_video.render;
+protocols.openai_video.render = function (ctx, task) {
+  const result = legacyImageResultsRender.call(this, ctx, task);
+  const outputs = task.status === "SUCCESS" && asyncMediaOutputs(task);
+  if (outputs) {
+    const first = outputs[0].url;
+    const secondary = outputs.length === 1 && trimmed(OSS_URL) && httpAddress(outputs[0].cdn_url);
+    if (secondary) Object.assign(result, publicAddressFields(first, secondary));
+    writePublicVideoAddresses(result, outputs.map(function (output) { return output.url; }));
+    const size = task.data.size;
+    if (result.size == null && typeof size === "string" && size.length <= 256) result.size = size;
+  }
+  return result;
+};
+
+function listVisualImageLayerArtifacts(task) {
+  const outputs = task.status === "SUCCESS" && asyncMediaOutputs(task);
+  if (!outputs) return legacyImageResultslistArtifacts(task);
+  const isVideo = (task.state && task.state.asyncMediaPassthrough === "video") ||
+    outputs === task.data.async_video_outputs || task.data.object === "video";
+  return outputs.slice(0, 64).map(function (_output, index) {
+    return {key: index === 0 ? "result" : "image-" + index, type: isVideo ? "video" : "image"};
+  });
+}
+
+export function buildContentRequest(ctx) {
+  const outputs = asyncMediaOutputs(ctx);
+  if (!outputs) return legacyImageResultsbuildContentRequest(ctx);
+  const key = ctx.artifactKey || "result";
+  const index = key === "result" ? 0 : (/^image-[1-9]\d*$/.test(key) ? Number(key.slice(6)) : -1);
+  if (!outputs[index]) throw new Error("artifact_not_found");
+  return {url: outputs[index].url, method: "GET", credentialless: true};
+}
+
+// Visual image layer delivery
+
+// The host caps signed attachments and Responses content parts at 64 entries.
+const VISUAL_LAYER_HOST_LIMIT = 64;
+function visualImageLayerData(task) {
+  const raw = task && task.data || {};
+  return raw.success === true ? raw.data || {} : raw;
+}
+export function listArtifacts(task) {
+  const artifacts = listVisualImageLayerArtifacts(task);
+  const data = visualImageLayerData(task);
+  if (data.image_layers === true || Array.isArray(data.async_image_outputs)) {
+    return artifacts.slice(0, VISUAL_LAYER_HOST_LIMIT);
+  }
+  return artifacts;
+}
+
+(function () {
+  if (!protocols.openai_image || !protocols.openai_responses) return;
+  function deliveredLayers(task) {
+    if (!task || task.status !== "SUCCESS" || !task.data) return null;
+    const data = visualImageLayerData(task);
+    const syncLayers = data.image_layers === true;
+    const outputs = syncLayers ? data.outputs : data.async_image_outputs;
+    if (!syncLayers && outputs === undefined) {
+      return typeof asyncMediaOutputs === "function" ? asyncMediaOutputs(task) : null;
+    }
+    if (!Array.isArray(outputs) || !outputs.length) throw new Error("invalid image layers");
+    if (outputs.some(function (layer) {
+      return !layer || typeof layer.url !== "string" || !/^https?:\/\/[^\s<>]+$/i.test(layer.url);
+    })) throw new Error("image layer must contain its hosted URL");
+    return outputs;
+  }
+  const originalImageRender = protocols.openai_image.render;
+  protocols.openai_image.render = withVisualDownstreamUsage(function (ctx, task) {
+    const layers = deliveredLayers(task);
+    if (!layers) return originalImageRender.call(this, ctx, task);
+    return {data: layers.map(function (layer) {
+      const fields = PROFILE.resultFields ? publicAddressFields(layer.url, layer.cdn_url || "") : {};
+      fields.url = layer.url;
+      return fields;
+    })};
+  }, "openai_image");
+  const originalResponsesRender = protocols.openai_responses.renderFinal;
+  protocols.openai_responses.renderFinal = withVisualDownstreamUsage(function (ctx, task) {
+    const layers = deliveredLayers(task);
+    if (!layers) return originalResponsesRender.call(this, ctx, task);
+    const artifacts = ctx.artifacts || {};
+    const raw = visualImageLayerData(task);
+    const markdown = layers.map(function (layer, index) {
+      if (index >= VISUAL_LAYER_HOST_LIMIT) return "![image](<" + layer.url + ">)";
+      const key = raw.image_layers !== true && index === 0 ? "result" : "image-" + index;
+      const artifact = artifacts[key];
+      if (!artifact || (artifact.type !== "image" && artifact.type !== "file") || typeof artifact.url !== "string" || !artifact.url || /[\s<>]/.test(artifact.url)) {
+        throw new Error("host layer artifact is unavailable");
+      }
+      return "![image](<" + artifact.url + ">)";
+    });
+    if (markdown.length > VISUAL_LAYER_HOST_LIMIT) {
+      const last = VISUAL_LAYER_HOST_LIMIT - 1;
+      const remaining = markdown.slice(last).join("\n\n");
+      markdown.length = last;
+      markdown.push(remaining);
+    }
+    const content = markdown.map(function (text) {
+      return {type: "output_text", text: text, annotations: [], logprobs: []};
+    });
+    return {output: [{type: "message", role: "assistant", content: content}]};
+  });
+})();
