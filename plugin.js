@@ -4,7 +4,7 @@ export const meta = {
   "name": "22222",
   "icon": "text",
   "description": "22222",
-  "version": "1.2.261212",
+  "version": "1.0.261215",
   "author": {
     "name": "ZZH"
   },
@@ -121,139 +121,8 @@ export const meta = {
       ]
     }
   ],
-  "relay": [
-    {
-      "incoming_path": "/v1/chat/completions",
-      "upstream_path": "http://172.28.0.1:3007/v1/sync-bridge/relay/execute",
-      "converter": "plugin",
-      "models": [
-        "gpt-image-2",
-        "gpt-image-2-2K",
-        "gpt-image-2-4K",
-        "gpt-image-2.5",
-        "gpt-image-2.6",
-        "gpt-image-2.6-2K",
-        "gpt-image-2.6-4K",
-        "gpt-image-2.6-gif",
-        "nano_banana_2",
-        "nano-banana-2.1",
-        "nano-banana-2.1-2K",
-        "nano-banana-2.1-4K",
-        "gemini-3.1-flash-image",
-        "gemini-3-pro-image",
-        "gemini-nano-banana-2.1",
-        "nano_banana_2-2K",
-        "nano_banana_2-4K",
-        "nano_banana_pro-1K",
-        "nano_banana_pro-2K",
-        "nano_banana_pro-4K",
-        "gemini-nano-banana-3",
-        "omni_flash-10s",
-        "omni_flash-10s-fl",
-        "omni_flash-hd-10s",
-        "omni_flash-hd-10s-fl",
-        "omni_1_2_flash-10s",
-        "omni_1_2_flash-10s-fl",
-        "omni_1_2_flash-hd-10s",
-        "omni_1_2_flash-hd-10s-fl",
-        "omni_1_2_flash-15s",
-        "omni_flash",
-        "veo_3_1-lite",
-        "veo_3_1-lite-fl",
-        "veo_3_1-lite-hd",
-        "veo_3_1-lite-hd-fl",
-        "veo_3_1-fast",
-        "muse-video",
-        "veo_3_1-fast-fl",
-        "muse-video-fl",
-        "grok-imagine-video-1.5",
-        "grok-imagine-video-1.5-lite",
-        "grok-imagine-video-1.5-fast",
-        "seedance-2.0",
-        "seedance-2.0-fast",
-        "seedance-2.5",
-        "seedance-2.5-10s",
-        "seedance-2.5-15s",
-        "seedance-2.5-30s",
-        "seedance-2.0-mini",
-        "minimax-h3-max",
-        "minimax-h3",
-        "minimax-h3-fast"
-      ],
-      "auth": {
-        "type": "header",
-        "name": "X-Upstream-Api-Key",
-        "value": "{api_key}"
-      }
-    },
-    {
-      "incoming_path": "/v1beta/models/{model}:generateContent",
-      "upstream_path": "http://172.28.0.1:3007/v1/sync-bridge/relay/execute",
-      "converter": "plugin",
-      "models": [
-        "gpt-image-2",
-        "gpt-image-2-2K",
-        "gpt-image-2-4K",
-        "gpt-image-2.5",
-        "gpt-image-2.6",
-        "gpt-image-2.6-2K",
-        "gpt-image-2.6-4K",
-        "gpt-image-2.6-gif",
-        "nano_banana_2",
-        "nano-banana-2.1",
-        "nano-banana-2.1-2K",
-        "nano-banana-2.1-4K",
-        "gemini-3.1-flash-image",
-        "gemini-3-pro-image",
-        "gemini-nano-banana-2.1",
-        "nano_banana_2-2K",
-        "nano_banana_2-4K",
-        "nano_banana_pro-1K",
-        "nano_banana_pro-2K",
-        "nano_banana_pro-4K",
-        "gemini-nano-banana-3",
-        "omni_flash-10s",
-        "omni_flash-10s-fl",
-        "omni_flash-hd-10s",
-        "omni_flash-hd-10s-fl",
-        "omni_1_2_flash-10s",
-        "omni_1_2_flash-10s-fl",
-        "omni_1_2_flash-hd-10s",
-        "omni_1_2_flash-hd-10s-fl",
-        "omni_1_2_flash-15s",
-        "omni_flash",
-        "veo_3_1-lite",
-        "veo_3_1-lite-fl",
-        "veo_3_1-lite-hd",
-        "veo_3_1-lite-hd-fl",
-        "veo_3_1-fast",
-        "muse-video",
-        "veo_3_1-fast-fl",
-        "muse-video-fl",
-        "grok-imagine-video-1.5",
-        "grok-imagine-video-1.5-lite",
-        "grok-imagine-video-1.5-fast",
-        "seedance-2.0",
-        "seedance-2.0-fast",
-        "seedance-2.5",
-        "seedance-2.5-10s",
-        "seedance-2.5-15s",
-        "seedance-2.5-30s",
-        "seedance-2.0-mini",
-        "minimax-h3-max",
-        "minimax-h3",
-        "minimax-h3-fast"
-      ],
-      "auth": {
-        "type": "header",
-        "name": "X-Upstream-Api-Key",
-        "value": "{api_key}"
-      }
-    }
-  ],
   "allowedHosts": [
-    "zygapi.com",
-    "172.28.0.1:3007"
+    "zygapi.com"
   ],
   "auth": "api_key",
   "usageProfiles": [
@@ -680,11 +549,6 @@ const RATIO_MAP = {
 // 通道协议。上游成功地址改 resultPath；模型映射改下面 models。
 const PROFILE = {
   "downstreamImageSync": true,
-  "downstreamChatSync": true,
-  "downstreamGeminiSync": true,
-  "downstreamGeminiOutputMode": "inline_data",
-  "downstreamIncludeVideo": true,
-  "downstreamFastVideoTest": true,
   "ossUrl": "",
   "ossTimeoutSeconds": 15,
   "ossAttempts": 3,
@@ -747,7 +611,8 @@ const PROFILE = {
     "audio",
     "reference_audio",
     "audios",
-    "input_audio"
+    "input_audio",
+    "audios"
   ],
   "refMax": 16,
   "contentType": "json",
@@ -1758,6 +1623,10 @@ const PROFILE = {
       "sendImageSize": true,
       "aspectField": "",
       "imageSizeField": "",
+      "customImageSize": true,
+      "customImageSizeField": "image_size",
+      "customImageSizeInput": "image_size",
+      "customImageLimits": {"minWidth":512,"minHeight":512,"maxWidth":2048,"maxHeight":2048,"maxRatio":8},
       "videoSizeMap": {},
       "qualityMode": "off",
       "qualityValue": "medium",
@@ -2245,7 +2114,7 @@ const PROFILE = {
       "sendSeconds": false,
       "secondsUpstream": "passthrough",
       "defaultSeconds": 15,
-      "minSeconds": 4,
+      "minSeconds": 3,
       "billBySeconds": true,
       "requestCountField": "request_count",
       "billByImageCount": false,
@@ -3454,7 +3323,74 @@ function videoTierFromPixels(value) {
   if (max >= 1280) return "720p";
   return "480p";
 }
+
+function visualCustomPixels(row, req) {
+  if (!row || row.customImageSize !== true || row.objectType !== "image" || !req) return null;
+  const gemini = PROFILE.upstreamMode === "sync";
+  if (gemini && PROFILE.syncBridge.format !== "gemini") return null;
+  const input = trimmed(row.customImageSizeInput) || "image_size";
+  const values = [req[input], req.image_size, req.imageSize, req.metadata && req.metadata.image_size];
+  for (const value of values) {
+    if (value == null || value === "" || (typeof value === "string" && /^(1K|2K|4K|8K)$/i.test(value.trim()))) continue;
+    const match = typeof value === "string" && /^([1-9]\d{0,7})x([1-9]\d{0,7})$/.exec(value);
+    if (!match) throw new Error(input + " must use WIDTHxHEIGHT");
+    const width = Number(match[1]), height = Number(match[2]);
+    const area = width * height;
+    const limits = row.customImageLimits || {"minWidth":512,"minHeight":512,"maxWidth":2048,"maxHeight":2048,"maxRatio":8};
+    const min = limits.minWidth * limits.minHeight;
+    const max = limits.maxWidth * limits.maxHeight;
+    if (!(area >= min && area <= max && area <= 67108864)) {
+      throw new Error(input + " pixel count must be between " + min + " and " + max);
+    }
+    if (!(Math.max(width, height) <= limits.maxRatio * Math.min(width, height))) {
+      throw new Error(input + " exceeds the maximum aspect ratio " + limits.maxRatio + ":1");
+    }
+    for (const edge of [1024,2048,4096,8192]) {
+      if (area <= edge * edge) return {size:value, gemini:gemini, billingTier:(edge / 1024) + "K"};
+    }
+    throw new Error(input + " exceeds 8K");
+  }
+  return null;
+}
+function visualCopySizeInput(target, raw, model) {
+  const row = findModel(model, raw);
+  if (!row || !row.customImageSize || row.objectType !== "image") return;
+  const key = trimmed(row.customImageSizeInput);
+  if (key && raw && target[key] == null && Object.prototype.hasOwnProperty.call(raw, key)) target[key] = raw[key];
+}
+function visualWritePixels(body, row, pixels) {
+  const keys = ["aspectRatio","aspect_ratio","image_size","imageSize","resolution","size",
+    trimmed(row.customImageSizeInput), row.aspectField || PROFILE.aspectField, row.imageSizeField || PROFILE.imageSizeField];
+  for (const key of keys) if (key) delete body[key];
+  if (body.metadata && typeof body.metadata === "object") {
+    const metadata = Object.assign({}, body.metadata);
+    for (const key of keys) if (key) delete metadata[key];
+    if (Object.keys(metadata).length) body.metadata = metadata;
+    else delete body.metadata;
+  }
+  const generation = Object.assign({}, typeof body.generationConfig === "object" && body.generationConfig || {});
+  const config = Object.assign({}, typeof generation.imageConfig === "object" && generation.imageConfig || {});
+  for (const key of keys) if (key) delete config[key];
+  delete generation.image_config;
+  delete generation.response_modalities;
+  delete body.generation_config;
+  if (pixels.gemini) {
+    config.imageSize = pixels.size;
+    generation.responseModalities = ["IMAGE"];
+  } else {
+    const field = trimmed(row.customImageSizeField) || "image_size";
+    if (!/^[a-zA-Z_][\w-]*$/.test(field) || /^(?:__proto__|prototype|constructor|model|prompt|input|image|images|seconds|duration|quality|messages|stream|aspectRatio|aspect_ratio|generationConfig|contents|metadata|n|image_count|response_format)$/i.test(field)) throw new Error("Invalid custom image size field");
+    body[field] = pixels.size;
+  }
+  if (Object.keys(config).length) generation.imageConfig = config;
+  else delete generation.imageConfig;
+  if (Object.keys(generation).length) body.generationConfig = generation;
+  else delete body.generationConfig;
+}
+
 function resolveBillingResolution(body, row) {
+  const pixels = visualCustomPixels(row, body);
+  if (pixels) return pixels.billingTier;
   const kind = billingKind(row);
   const modelName = trimmed((body && body.model) || (row && row.downstream) || "");
   const fromName = tierFromModelName(modelName, kind);
@@ -3756,6 +3692,11 @@ function pixelSizeFor(row, body, resolution, aspect) {
   return (RATIO_MAP[aspect] && RATIO_MAP[aspect][resolution]) || "";
 }
 function applyModel(row, body) {
+  const pixels = visualCustomPixels(row, body);
+  if (pixels) {
+    assertSupportedResolution(row, pixels.billingTier);
+    return {upstream:row.upstream || body.model, pixels:pixels};
+  }
   let upstream = (row && row.upstream) || (body && body.model);
   const aspect = resolveAspect(body, row);
   const tier = parseTier(body, row);
@@ -4858,7 +4799,7 @@ export function buildSubmitRequest(ctx) {
   }
   writeQuality(body, row, req);
   if (PROFILE.createQuery && PROFILE.createQuery.replyType) body.replyType = PROFILE.createQuery.replyType;
-  const useMultipart = shouldUseMultipart(hasImages || hasAudio);
+  const useMultipart = !(resolved.pixels && resolved.pixels.gemini) && shouldUseMultipart(hasImages || hasAudio);
   const modernMedia = hasConfiguredMediaMaps(row) && !(useMultipart && usesOnlyLegacyMediaMaps(row));
   if (modernMedia) {
     applyGeneratedAudioSwitch(body, row, req);
@@ -4889,6 +4830,7 @@ export function buildSubmitRequest(ctx) {
   writeResponseFormat(body, req);
   writeOutgoingSeconds(body, row, resolved.seconds, req);
   writeImageCount(body, row, req);
+  if (resolved.pixels) visualWritePixels(body, row, resolved.pixels);
   let p = PROFILE.createPath;
   if (PROFILE.byReferenceImage) p = hasImages ? PROFILE.byReferenceImage.with || p : PROFILE.byReferenceImage.without || p;
   const descriptor = {
@@ -5274,6 +5216,7 @@ function legacyImageResultsbuildContentRequest(ctx) {
       const request = {prompt: texts.join("\n"), n: 1};
       const fields = ["size", "quality", "aspect_ratio", "aspectRatio", "resolution", "image_size", "imageSize", "n", "image_count"];
       for (let i = 0; i < fields.length; i++) if (body[fields[i]] !== undefined) request[fields[i]] = body[fields[i]];
+      visualCopySizeInput(request, body, ctx.model);
       if (body.response_format !== undefined) throw new Error("Responses returns image links; response_format is only supported on Images endpoints");
       if (body.mask !== undefined) throw new Error("mask is not supported by this visual plugin");
       if (images.length) setOutgoingPath(request, (PROFILE.refAccept || [])[0] || "images", images);
@@ -5362,414 +5305,6 @@ if (PROFILE.downstreamImageSync === true) {
   protocols.openai_image.render = withVisualDownstreamUsage(protocols.openai_image.render, "openai_image");
   protocols.openai_responses.renderFinal = withVisualDownstreamUsage(protocols.openai_responses.renderFinal);
 }
-
-// Visual downstream relay protocol v1
-const RELAY_BRIDGE_ENDPOINT = "http://172.28.0.1:3007";
-function relayBaseUrl() {
-  return RELAY_BRIDGE_ENDPOINT;
-}
-function relayReferenceImage(value) {
-  if (typeof value === "string") {
-    const text = trimmed(value);
-    if (/^(?:https?:\/\/|data:image\/)/i.test(text)) return text;
-    return "";
-  }
-  if (value && typeof value === "object") {
-    return relayReferenceImage(value.url || value.image_url);
-  }
-  return "";
-}
-function relayExtractChatInput(body) {
-  if (!body || typeof body !== "object" || Array.isArray(body)) {
-    throw new Error("Chat request body must be a JSON object");
-  }
-  const messages = Array.isArray(body.messages) ? body.messages : [];
-  if (!messages.length) throw new Error("messages must not be empty");
-  let userMessage = null;
-  for (let i = messages.length - 1; i >= 0; i--) {
-    if (messages[i] && messages[i].role === "user") {
-      userMessage = messages[i];
-      break;
-    }
-  }
-  if (!userMessage) throw new Error("a user message is required");
-  const texts = [];
-  const images = [];
-  function pushImage(candidate) {
-    const normalized = relayReferenceImage(candidate);
-    if (normalized && images.indexOf(normalized) === -1) images.push(normalized);
-  }
-  if (typeof userMessage.content === "string") {
-    if (trimmed(userMessage.content)) texts.push(trimmed(userMessage.content));
-  } else if (Array.isArray(userMessage.content)) {
-    for (let i = 0; i < userMessage.content.length; i++) {
-      const part = userMessage.content[i];
-      if (!part || typeof part !== "object") continue;
-      if ((part.type === "text" || part.type === "input_text") && typeof part.text === "string" && trimmed(part.text)) {
-        texts.push(trimmed(part.text));
-      } else if (part.type === "image_url" || part.type === "input_image") {
-        pushImage(part.image_url || part.url);
-      }
-    }
-  }
-  if (!texts.length) throw new Error("a prompt is required");
-  const maxRefs = Math.min(Math.max(Number(PROFILE.refMax) || 8, 1), 32);
-  const request = { prompt: texts.join("\n"), n: 1 };
-  const passFields = [
-    "size",
-    "quality",
-    "aspect_ratio",
-    "aspectRatio",
-    "resolution",
-    "image_size",
-    "imageSize",
-    "seconds",
-    "duration",
-    "audio",
-    "generate_audio",
-    "with_audio",
-    "mode",
-    "seed",
-    "negative_prompt",
-    "watermark",
-    "first_last_frame",
-  ];
-  for (let i = 0; i < passFields.length; i++) {
-    const key = passFields[i];
-    if (body[key] !== undefined && body[key] !== null) request[key] = body[key];
-  }
-  if (images.length) {
-    const sliced = images.slice(0, maxRefs);
-    const refField = (PROFILE.refAccept && PROFILE.refAccept[0]) || "images";
-    if (typeof setOutgoingPath === "function") setOutgoingPath(request, refField, sliced);
-    else request[refField] = sliced;
-  }
-  return { request: request, images: images.slice(0, maxRefs) };
-}
-function relayExtractGeminiInput(body) {
-  if (!body || typeof body !== "object" || Array.isArray(body)) {
-    throw new Error("Gemini request body must be a JSON object");
-  }
-  const contents = Array.isArray(body.contents) ? body.contents : [];
-  if (!contents.length) throw new Error("contents must not be empty");
-  let userContent = null;
-  for (let i = contents.length - 1; i >= 0; i--) {
-    const item = contents[i];
-    if (item && (!item.role || item.role === "user")) {
-      userContent = item;
-      break;
-    }
-  }
-  if (!userContent) throw new Error("a user content entry is required");
-  const parts = Array.isArray(userContent.parts) ? userContent.parts : [];
-  const texts = [];
-  const images = [];
-  function pushImage(candidate) {
-    const normalized = relayReferenceImage(candidate);
-    if (normalized && images.indexOf(normalized) === -1) images.push(normalized);
-  }
-  for (let i = 0; i < parts.length; i++) {
-    const part = parts[i];
-    if (!part || typeof part !== "object") continue;
-    if (typeof part.text === "string" && trimmed(part.text)) {
-      texts.push(trimmed(part.text));
-    }
-    const inline = part.inlineData || part.inline_data;
-    if (inline && typeof inline === "object" && typeof inline.data === "string" && trimmed(inline.data)) {
-      const mime = trimmed(inline.mimeType || inline.mime_type) || "image/png";
-      pushImage("data:" + mime + ";base64," + trimmed(inline.data));
-    }
-    const fileData = part.fileData || part.file_data;
-    if (fileData && typeof fileData === "object") {
-      pushImage(fileData.fileUri || fileData.file_uri);
-    }
-  }
-  if (!texts.length) throw new Error("a prompt is required");
-  const maxRefs = Math.min(Math.max(Number(PROFILE.refMax) || 8, 1), 32);
-  const request = { prompt: texts.join("\n"), n: 1 };
-  const genCfg = body.generationConfig || body.generation_config || {};
-  const imgCfg = genCfg.imageConfig || genCfg.image_config || {};
-  if (imgCfg.aspectRatio) request.aspect_ratio = imgCfg.aspectRatio;
-  if (imgCfg.aspect_ratio) request.aspect_ratio = imgCfg.aspect_ratio;
-  if (imgCfg.imageSize) request.image_size = imgCfg.imageSize;
-  if (imgCfg.image_size) request.image_size = imgCfg.image_size;
-  if (images.length) {
-    const sliced = images.slice(0, maxRefs);
-    const refField = (PROFILE.refAccept && PROFILE.refAccept[0]) || "images";
-    if (typeof setOutgoingPath === "function") setOutgoingPath(request, refField, sliced);
-    else request[refField] = sliced;
-  }
-  return { request: request, images: images.slice(0, maxRefs) };
-}
-function relayBuildUpstreamDescriptor(ctx, reqModel, requestBody) {
-  const submitFn = typeof legacybuildSubmitRequest === "function" ? legacybuildSubmitRequest : buildSubmitRequest;
-  const descriptor = submitFn({
-    baseUrl: ctx.baseUrl,
-    apiKey: "",
-    model: reqModel,
-    upstreamModel: reqModel,
-    requestBody: requestBody,
-    files: [],
-    publicTaskId: "",
-  });
-  const headers = {};
-  if (descriptor && descriptor.headers && typeof descriptor.headers === "object") {
-    const keys = Object.keys(descriptor.headers);
-    for (let i = 0; i < keys.length; i++) {
-      const k = keys[i];
-      if (k.toLowerCase() === "authorization") continue;
-      headers[k] = descriptor.headers[k];
-    }
-  }
-  const prepared = {
-    url: descriptor.url,
-    method: descriptor.method || "POST",
-    headers: headers,
-    body: descriptor.body,
-    bodyType: descriptor.bodyType || "json",
-    parts: descriptor.parts,
-  };
-  if (prepared.parts && Array.isArray(prepared.parts)) {
-    for (let i = 0; i < prepared.parts.length; i++) {
-      const part = prepared.parts[i];
-      if (typeof part.value === "string" && /^(?:https?:\/\/|data:image\/)/i.test(part.value)) {
-        part.is_file = true;
-      }
-    }
-  }
-  return prepared;
-}
-function relayParseErrorMessage(raw, fallback) {
-  try {
-    const parsed = JSON.parse(raw);
-    if (parsed && parsed.error && typeof parsed.error.message === "string" && parsed.error.message) {
-      return parsed.error.message;
-    }
-    if (parsed && typeof parsed.message === "string" && parsed.message) {
-      return parsed.message;
-    }
-  } catch (_ignored) {}
-  return fallback;
-}
-function relayIsChannelTestFingerprint(protocol, body) {
-  if (!body || typeof body !== "object" || Array.isArray(body)) return false;
-  if (protocol === "gemini") {
-    const contents = Array.isArray(body.contents) ? body.contents : [];
-    if (contents.length !== 1) return false;
-    const parts = contents[0] && Array.isArray(contents[0].parts) ? contents[0].parts : [];
-    if (parts.length !== 1 || trimmed(parts[0] && parts[0].text) !== "hi") return false;
-    const genCfg = body.generationConfig && typeof body.generationConfig === "object" ? body.generationConfig : {};
-    if (Number(genCfg.maxOutputTokens) !== 3000) return false;
-    if (genCfg.imageConfig || body.tools) return false;
-    return true;
-  }
-  const messages = Array.isArray(body.messages) ? body.messages : [];
-  if (messages.length !== 1) return false;
-  const msg = messages[0];
-  if (!msg || msg.role !== "user" || typeof msg.content !== "string" || trimmed(msg.content) !== "hi") return false;
-  const maxTok = Number(body.max_tokens || body.max_completion_tokens || 0);
-  if (maxTok !== 16) return false;
-  if (
-    body.temperature != null ||
-    body.top_p != null ||
-    body.tools != null ||
-    body.tool_choice != null ||
-    body.response_format != null ||
-    body.n != null
-  ) {
-    return false;
-  }
-  return true;
-}
-export function convertRequest(ctx, req) {
-  const path = String((ctx && ctx.path) || (req && req.path) || "");
-  const isGemini = path.indexOf("/v1beta/models/") === 0;
-  const protocol = isGemini ? "gemini" : "openai_chat";
-  const extracted = isGemini ? relayExtractGeminiInput(req.body) : relayExtractChatInput(req.body);
-  const reqModel = trimmed(req.model || (req.body && req.body.model));
-  const row = findModel(reqModel, extracted.request) || {};
-  const isVideo = row.objectType === "video";
-  const resolved = applyModel(row, Object.assign({}, extracted.request, { model: reqModel }));
-  const upstreamRequest = relayBuildUpstreamDescriptor(ctx, reqModel, extracted.request);
-  const upstreamMode = PROFILE.upstreamMode === "sync" ? "sync" : "async";
-  const syncCfg = PROFILE.syncBridge || {};
-  const asyncLayers = upstreamMode === "async" && PROFILE.asyncImageResults;
-  const layerModel = asyncLayers ? asyncLayers.model : syncCfg.imageLayerModel;
-  const imageLayers = asyncLayers
-    ? (!trimmed(OSS_URL) || layerModel === row.downstream)
-    : !isVideo && Boolean(layerModel) && layerModel === row.downstream;
-  const referenceFields = typeof configuredMediaMaps === "function"
-    ? uniqueMedia(configuredMediaMaps(row).filter(function (m) { return m.kind !== "copy"; }).map(function (m) { return m.to; }).concat(imageMapTargets(row)))
-    : [];
-  const resultPaths = Array.isArray(syncCfg.resultPaths) && syncCfg.resultPaths.length
-    ? syncCfg.resultPaths
-    : (PROFILE.resultPath ? [PROFILE.resultPath] : []);
-  const configuredSec = Number(syncCfg.upstreamSeconds) || 0;
-  const upstreamSeconds = isVideo
-    ? Math.max(configuredSec, 600)
-    : (configuredSec || 300);
-  const fastAsyncTest =
-    isVideo &&
-    !imageLayers &&
-    upstreamMode === "async" &&
-    PROFILE.downstreamFastVideoTest !== false &&
-    relayIsChannelTestFingerprint(protocol, req.body);
-  const payload = {
-    contract_version: 1,
-    downstream_protocol: protocol,
-    media_kind: isVideo ? "video" : "image",
-    fast_async_test: fastAsyncTest,
-    client_stream: Boolean(req.stream),
-    gemini_output_mode: "inline_data",
-    upstream_mode: upstreamMode,
-    plugin_key: meta.key,
-    plugin_version: meta.version,
-    model: reqModel,
-    upstream_model: resolved.upstream || reqModel,
-    format: syncCfg.format || "prepared",
-    upstream_base_url: ctx.baseUrl,
-    upstream_seconds: upstreamSeconds,
-    result_paths: resultPaths,
-    upstream_secondary_path: PROFILE.upstreamSecondaryPath || "",
-    image_config: { aspectRatio: resolved.aspect || (upstreamMode === "sync" && syncCfg.format === "gemini" && billingKind(row) === "image" && /^\d+[x×*]\d+$/i.test(trimmed(resolved.size).replace(/\s/g, "")) ? resolveAspect(extracted.request, row) : ""), imageSize: resolved.tier || "" },
-    request: upstreamRequest,
-    references: extracted.images,
-    reference_fields: referenceFields,
-    transfer: {
-      url: OSS_URL,
-      seconds: PROFILE.ossTimeoutSeconds || 30,
-      attempts: PROFILE.ossAttempts || 2,
-      max_failures: PROFILE.ossMaxFailures || 0,
-      failure_action: PROFILE.ossFailureAction || "fail_refund",
-      public_base_url: PROFILE.mediaProxyBaseUrl || "",
-      primary_path: PROFILE.ossResultPath || "url",
-      secondary_path: PROFILE.ossSecondaryResultPath || "",
-    },
-  };
-  if (isVideo || PROFILE.downstreamGeminiOutputMode === "markdown_url") {
-    payload.gemini_output_mode = "markdown_url";
-  } else if (imageLayers && PROFILE.downstreamGeminiOutputMode === "file_data") {
-    payload.gemini_output_mode = "file_data";
-  }
-  if (imageLayers) {
-    payload.image_layers = true;
-    if (asyncLayers) {
-      payload.result_paths = [asyncLayers.collection.trim()];
-      payload.image_address_path = asyncLayers.address.trim();
-      if (asyncLayers.urlArrayFirst === true) payload.result_url_array_first = true;
-    }
-  }
-  if (upstreamMode === "async") {
-    payload.async_query = {
-      url_template: joinUrl(ctx.baseUrl, PROFILE.queryPath || "/v1/videos/{id}", PROFILE.queryQuery, "{id}"),
-      method: PROFILE.queryMethod || "GET",
-      task_id_path: PROFILE.taskIdPath || "",
-      status_path: PROFILE.statusPath || "",
-      result_path: PROFILE.resultPath || "",
-      accept_submit_result: PROFILE.acceptSubmitResult === true,
-      poll_interval_ms: 2000,
-    };
-  }
-  return {
-    url: relayBaseUrl() + "/v1/sync-bridge/relay/execute",
-    body: payload,
-    stream: true,
-    state: {
-      protocol: protocol,
-      model: reqModel,
-      clientStream: Boolean(req.stream),
-      completed: false,
-    },
-  };
-}
-export function convertResponse(_ctx, resp) {
-  const status = resp && resp.status ? Number(resp.status) : 502;
-  const message = relayParseErrorMessage(resp && resp.body, "副后端中转返回错误 (HTTP " + status + ")");
-  return { error: { status: status >= 400 && status <= 599 ? status : 502, message: message, type: "upstream_error" } };
-}
-export function convertStreamEvent(ctx, input) {
-  const state = (ctx && ctx.state) || { protocol: "openai_chat", model: "", clientStream: false, completed: false };
-  if (input && input.done) {
-    if (state.completed) return {};
-    return { error: { status: 502, message: "副后端流意外中断，未返回成品", type: "upstream_error" } };
-  }
-  if (!input || !input.data) return {};
-  let event;
-  try {
-    event = JSON.parse(input.data);
-  } catch (_ignored) {
-    return {};
-  }
-  if (!event || typeof event !== "object") return {};
-  if (event.type === "ping") return {};
-  if (event.type === "error") {
-    const status = Number(event.status) || 400;
-    return {
-      error: {
-        status: status >= 400 && status <= 599 ? status : 400,
-        message: String(event.message || "生成失败"),
-        type: String(event.error_type || "upstream_error"),
-      },
-    };
-  }
-  if (event.type === "final" && event.body) {
-    const nextState = {
-      protocol: state.protocol,
-      model: state.model,
-      clientStream: state.clientStream,
-      completed: true,
-    };
-    if (!state.clientStream) {
-      return { body: event.body, state: nextState };
-    }
-    if (state.protocol === "gemini") {
-      return { events: [{ data: event.body }], state: nextState };
-    }
-    const reply = event.body;
-    const id = reply.id || "chatcmpl-relay";
-    const created = reply.created || Math.floor(Date.now() / 1000);
-    const model = reply.model || state.model;
-    const choice = Array.isArray(reply.choices) && reply.choices[0] ? reply.choices[0] : {};
-    const content = (choice.message && choice.message.content) || "";
-    const usage = reply.usage || { prompt_tokens: 1, completion_tokens: 1, total_tokens: 2 };
-    return {
-      events: [
-        {
-          data: {
-            id: id,
-            object: "chat.completion.chunk",
-            created: created,
-            model: model,
-            choices: [{ index: 0, delta: { role: "assistant", content: content }, finish_reason: null }],
-          },
-        },
-        {
-          data: {
-            id: id,
-            object: "chat.completion.chunk",
-            created: created,
-            model: model,
-            choices: [{ index: 0, delta: {}, finish_reason: "stop" }],
-          },
-        },
-        {
-          data: {
-            id: id,
-            object: "chat.completion.chunk",
-            created: created,
-            model: model,
-            choices: [],
-            usage: usage,
-          },
-        },
-        { data: "[DONE]" },
-      ],
-      state: nextState,
-    };
-  }
-  return {};
-}
-// End visual downstream relay protocol v1
 
 // Visual asynchronous image results
 
