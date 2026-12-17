@@ -4,7 +4,7 @@ export const meta = {
   "name": "22222",
   "icon": "text",
   "description": "22222",
-  "version": "1.0.261215",
+  "version": "1.0.261217",
   "author": {
     "name": "ZZH"
   },
@@ -46,6 +46,7 @@ export const meta = {
     "veo_3_1-lite-hd-fl",
     "veo_3_1-fast",
     "muse-video",
+    "muse-video-v2",
     "veo_3_1-fast-fl",
     "muse-video-fl",
     "grok-imagine-video-1.5",
@@ -181,6 +182,7 @@ export const meta = {
       "models": [
         "omni_flash",
         "muse-video",
+        "muse-video-v2",
         "muse-video-fl"
       ],
       "schema": {
@@ -265,7 +267,25 @@ export const meta = {
     {
       "models": [
         "minimax-h3-max",
-        "minimax-h3",
+        "minimax-h3"
+      ],
+      "schema": {
+        "resolution": {
+          "enum": [
+            "480p",
+            "768p"
+          ],
+          "description": "视频分辨率"
+        },
+        "seconds": {
+          "type": "number",
+          "unit": "second",
+          "description": "视频生成单价"
+        }
+      }
+    },
+    {
+      "models": [
         "minimax-h3-fast"
       ],
       "schema": {
@@ -280,6 +300,11 @@ export const meta = {
           "type": "number",
           "unit": "second",
           "description": "视频生成单价"
+        },
+        "input_video_seconds": {
+          "type": "number",
+          "unit": "second",
+          "description": "参考视频输入单价"
         }
       }
     },
@@ -2422,6 +2447,54 @@ const PROFILE = {
       "defaultAudio": true
     },
     {
+      "downstream": "muse-video-v2",
+      "upstream": "muse-video-v2",
+      "resolution": "720p",
+      "supportedResolutions": ["720p","1080p"],
+      "videoAspectRatios": ["16:9","9:16","1:1"],
+      "duration": false,
+      "firstLastFrameMode": "off",
+      "sendMode": "pixel",
+      "suffixStyle": "axis",
+      "defaultAspect": "omit",
+      "objectType": "video",
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
+      "imageField": "images",
+      "firstFrameField": "",
+      "lastFrameField": "",
+      "sendSize": true,
+      "sendAspect": false,
+      "sendImageSize": false,
+      "aspectField": "",
+      "imageSizeField": "",
+      "videoSizeMap": {"480p":{"16:9":"854x480","9:16":"480x854"},"720p":{"16:9":"1280x720","9:16":"720x1280"},"768p":{"16:9":"1366x768","9:16":"768x1366"},"1080p":{"16:9":"1920x1080","9:16":"1080x1920"},"2K":{"16:9":"2560x1440","9:16":"1440x2560"},"4K":{"16:9":"3840x2160","9:16":"2160x3840"}},
+      "qualityMode": "off",
+      "qualityValue": "medium",
+      "sendQuality": false,
+      "sendSeconds": false,
+      "secondsUpstream": "passthrough",
+      "defaultSeconds": 10,
+      "minSeconds": 5,
+      "billBySeconds": true,
+      "requestCountField": "request_count",
+      "billByImageCount": false,
+      "allowVideoUpload": true,
+      "allowImageVideoReference": false,
+      "maxReferenceVideos": 5,
+      "billByReferenceVideo": false,
+      "billByInputVideoSeconds": false,
+      "inputVideoReserveSeconds": 15,
+      "inputVideoMaxSeconds": 15,
+      "inputVideoSecondsPath": "usage.input_seconds",
+      "audioField": "",
+      "maxReferenceAudios": 1,
+      "billByAudio": false,
+      "audioRequestField": "generate_audio",
+      "audioOutputField": "",
+      "defaultAudio": true
+    },
+    {
       "downstream": "veo_3_1-fast-fl",
       "upstream": "veo_3_1-fast-fl",
       "resolution": "720p",
@@ -3130,7 +3203,7 @@ const PROFILE = {
       "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
+      "billByInputVideoSeconds": true,
       "inputVideoReserveSeconds": 15,
       "inputVideoMaxSeconds": 15,
       "inputVideoSecondsPath": "usage.input_seconds",
@@ -3324,12 +3397,37 @@ function videoTierFromPixels(value) {
   return "480p";
 }
 
+function visualSetModelField(body, path, value) {
+  if (!/^[a-zA-Z_][\w-]*(?:\.[a-zA-Z_][\w-]*)*$/.test(path) || /(?:^|\.)(?:__proto__|prototype|constructor)(?:\.|$)|^(?:model|prompt)\./i.test(path)) throw new Error("Invalid model field path");
+  const parts = path.split(".");
+  function write(target, index) {
+    const key = parts[index];
+    if (Object.prototype.hasOwnProperty.call(Object.prototype, key)) throw new Error("Invalid model field path");
+    if (index + 1 === parts.length) {
+      if (value === undefined) delete target[key];
+      else target[key] = value;
+      return;
+    }
+    const current = target[key];
+    const object = current && typeof current === "object" && !Array.isArray(current);
+    if (!object && value === undefined) return;
+    const child = Object.assign(Object.create(null), object ? current : {});
+    write(child, index + 1);
+    if (value === undefined && !Object.keys(child).length) delete target[key];
+    else target[key] = child;
+  }
+  write(body, 0);
+}
+
 function visualCustomPixels(row, req) {
   if (!row || row.customImageSize !== true || row.objectType !== "image" || !req) return null;
   const gemini = PROFILE.upstreamMode === "sync";
   if (gemini && PROFILE.syncBridge.format !== "gemini") return null;
   const input = trimmed(row.customImageSizeInput) || "image_size";
-  const values = [req[input], req.image_size, req.imageSize, req.metadata && req.metadata.image_size];
+  const values = [getPath(req, input)];
+  if (input !== "image_size") values.push(req.image_size);
+  if (input !== "imageSize") values.push(req.imageSize);
+  if (input !== "metadata.image_size") values.push(req.metadata && req.metadata.image_size);
   for (const value of values) {
     if (value == null || value === "" || (typeof value === "string" && /^(1K|2K|4K|8K)$/i.test(value.trim()))) continue;
     const match = typeof value === "string" && /^([1-9]\d{0,7})x([1-9]\d{0,7})$/.exec(value);
@@ -3355,13 +3453,19 @@ function visualCustomPixels(row, req) {
 function visualCopySizeInput(target, raw, model) {
   const row = findModel(model, raw);
   if (!row || !row.customImageSize || row.objectType !== "image") return;
-  const key = trimmed(row.customImageSizeInput);
-  if (key && raw && target[key] == null && Object.prototype.hasOwnProperty.call(raw, key)) target[key] = raw[key];
+  const key = trimmed(row.customImageSizeInput) || "image_size";
+  if (!raw || getPath(target, key) != null) return;
+  const value = getPath(raw, key);
+  if (value != null) visualSetModelField(target, key, value);
 }
 function visualWritePixels(body, row, pixels) {
   const keys = ["aspectRatio","aspect_ratio","image_size","imageSize","resolution","size",
     trimmed(row.customImageSizeInput), row.aspectField || PROFILE.aspectField, row.imageSizeField || PROFILE.imageSizeField];
-  for (const key of keys) if (key) delete body[key];
+  for (const key of keys) {
+    if (!key) continue;
+    delete body[key];
+    if (key.indexOf(".") >= 0 && getPath(body, trimmed(key)) !== undefined) visualSetModelField(body, trimmed(key), undefined);
+  }
   if (body.metadata && typeof body.metadata === "object") {
     const metadata = Object.assign({}, body.metadata);
     for (const key of keys) if (key) delete metadata[key];
@@ -3379,8 +3483,10 @@ function visualWritePixels(body, row, pixels) {
     generation.responseModalities = ["IMAGE"];
   } else {
     const field = trimmed(row.customImageSizeField) || "image_size";
-    if (!/^[a-zA-Z_][\w-]*$/.test(field) || /^(?:__proto__|prototype|constructor|model|prompt|input|image|images|seconds|duration|quality|messages|stream|aspectRatio|aspect_ratio|generationConfig|contents|metadata|n|image_count|response_format)$/i.test(field)) throw new Error("Invalid custom image size field");
-    body[field] = pixels.size;
+    const parts = field.split(".");
+    const reserved = /^(?:__proto__|prototype|constructor|model|prompt|input|image|images|seconds|duration|quality|messages|stream|aspectRatio|aspect_ratio|generationConfig|contents|metadata|n|image_count|response_format)$/i;
+    if ((parts[0] !== "metadata" && reserved.test(parts[0])) || reserved.test(parts.pop())) throw new Error("Invalid custom image size field");
+    visualSetModelField(body, field, pixels.size);
   }
   if (Object.keys(config).length) generation.imageConfig = config;
   else delete generation.imageConfig;
