@@ -4,7 +4,7 @@ export const meta = {
   "name": "22222",
   "icon": "text",
   "description": "22222",
-  "version": "1.0.261217",
+  "version": "1.0.261218",
   "author": {
     "name": "ZZH"
   },
@@ -267,25 +267,7 @@ export const meta = {
     {
       "models": [
         "minimax-h3-max",
-        "minimax-h3"
-      ],
-      "schema": {
-        "resolution": {
-          "enum": [
-            "480p",
-            "768p"
-          ],
-          "description": "视频分辨率"
-        },
-        "seconds": {
-          "type": "number",
-          "unit": "second",
-          "description": "视频生成单价"
-        }
-      }
-    },
-    {
-      "models": [
+        "minimax-h3",
         "minimax-h3-fast"
       ],
       "schema": {
@@ -2458,7 +2440,7 @@ const PROFILE = {
       "suffixStyle": "axis",
       "defaultAspect": "omit",
       "objectType": "video",
-      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"},{"kind":"videos_all","from":"","to":"videos","outputMode":"array"},{"kind":"audios_all","from":"","to":"audios","outputMode":"array"}],
       "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
       "imageField": "images",
       "firstFrameField": "",
@@ -2481,14 +2463,14 @@ const PROFILE = {
       "billByImageCount": false,
       "allowVideoUpload": true,
       "allowImageVideoReference": false,
-      "maxReferenceVideos": 5,
+      "maxReferenceVideos": 6,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
       "inputVideoReserveSeconds": 15,
       "inputVideoMaxSeconds": 15,
       "inputVideoSecondsPath": "usage.input_seconds",
       "audioField": "",
-      "maxReferenceAudios": 1,
+      "maxReferenceAudios": 5,
       "billByAudio": false,
       "audioRequestField": "generate_audio",
       "audioOutputField": "",
@@ -3107,7 +3089,7 @@ const PROFILE = {
       "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
+      "billByInputVideoSeconds": true,
       "inputVideoReserveSeconds": 15,
       "inputVideoMaxSeconds": 15,
       "inputVideoSecondsPath": "usage.input_seconds",
@@ -3155,7 +3137,7 @@ const PROFILE = {
       "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
-      "billByInputVideoSeconds": false,
+      "billByInputVideoSeconds": true,
       "inputVideoReserveSeconds": 15,
       "inputVideoMaxSeconds": 15,
       "inputVideoSecondsPath": "usage.input_seconds",
