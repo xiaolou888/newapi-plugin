@@ -4,7 +4,7 @@ export const meta = {
   "name": "22222",
   "icon": "text",
   "description": "22222",
-  "version": "1.0.261218",
+  "version": "1.0.261219",
   "author": {
     "name": "ZZH"
   },
@@ -30,6 +30,7 @@ export const meta = {
     "nano_banana_pro-2K",
     "nano_banana_pro-4K",
     "gemini-nano-banana-3",
+    "muse-image-2.0",
     "omni_flash-10s",
     "omni_flash-10s-fl",
     "omni_flash-hd-10s",
@@ -89,7 +90,8 @@ export const meta = {
         "nano_banana_pro-1K",
         "nano_banana_pro-2K",
         "nano_banana_pro-4K",
-        "gemini-nano-banana-3"
+        "gemini-nano-banana-3",
+        "muse-image-2.0"
       ]
     },
     {
@@ -115,7 +117,8 @@ export const meta = {
         "nano_banana_pro-1K",
         "nano_banana_pro-2K",
         "nano_banana_pro-4K",
-        "gemini-nano-banana-3"
+        "gemini-nano-banana-3",
+        "muse-image-2.0"
       ],
       "supports": [
         "sync"
@@ -365,7 +368,8 @@ export const meta = {
         "nano_banana_2",
         "gemini-3.1-flash-image",
         "gemini-3-pro-image",
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-2.1",
+        "muse-image-2.0"
       ],
       "schema": {
         "resolution": {
@@ -1647,6 +1651,58 @@ const PROFILE = {
       "billByImageCount": false,
       "allowVideoUpload": false,
       "allowImageVideoReference": true,
+      "maxReferenceVideos": 1,
+      "billByReferenceVideo": false,
+      "billByInputVideoSeconds": false,
+      "inputVideoReserveSeconds": 15,
+      "inputVideoMaxSeconds": 15,
+      "inputVideoSecondsPath": "usage.input_seconds",
+      "audioField": "",
+      "maxReferenceAudios": 1,
+      "billByAudio": false,
+      "audioRequestField": "generate_audio",
+      "audioOutputField": "",
+      "defaultAudio": true
+    },
+    {
+      "downstream": "muse-image-2.0",
+      "upstream": "muse-image-2.0",
+      "resolution": "1K",
+      "supportedResolutions": ["1K","2K","4K"],
+      "videoAspectRatios": ["16:9","9:16","1:1","4:3","3:4","21:9"],
+      "duration": false,
+      "firstLastFrameMode": "off",
+      "sendMode": "tier_plus_ratio",
+      "suffixStyle": "axis",
+      "defaultAspect": "omit",
+      "objectType": "image",
+      "mediaMaps": [{"kind":"images_all","from":"","to":"images","outputMode":"array"}],
+      "imageMaps": [{"kind":"images_all","from":"","to":"images"}],
+      "imageField": "images",
+      "firstFrameField": "",
+      "lastFrameField": "",
+      "sendSize": false,
+      "sendAspect": true,
+      "sendImageSize": true,
+      "aspectField": "",
+      "imageSizeField": "",
+      "customImageSize": true,
+      "customImageSizeField": "size",
+      "customImageSizeInput": "size",
+      "customImageLimits": {"minWidth":512,"minHeight":512,"maxWidth":2048,"maxHeight":2048,"maxRatio":8},
+      "videoSizeMap": {},
+      "qualityMode": "off",
+      "qualityValue": "medium",
+      "sendQuality": false,
+      "sendSeconds": false,
+      "secondsUpstream": "off",
+      "defaultSeconds": 0,
+      "minSeconds": 4,
+      "billBySeconds": false,
+      "requestCountField": "request_count",
+      "billByImageCount": false,
+      "allowVideoUpload": false,
+      "allowImageVideoReference": false,
       "maxReferenceVideos": 1,
       "billByReferenceVideo": false,
       "billByInputVideoSeconds": false,
